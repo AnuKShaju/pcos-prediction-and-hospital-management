@@ -1,0 +1,27 @@
+{%include 'admin_header.html'%}
+<section id="hero" class="d-flex align-items-center">
+    <div class="container">
+    
+        </div>
+        </section>
+        <form action="" style="margin-top: -800px;" method="post">
+        <table border="2" class="table table-hover" >
+        
+            <tr>
+                <th>Date and time</th>
+                <th>Medicine</th>
+                <th>Med Pres Description</th>
+                <th></th>
+            </tr>
+    
+            {%for i in data['view']%}
+            <tr>
+                <td>{{i['date_time']}}</td>
+                <td>{{i['medicine_name']}}</td>
+                <td>{{i['med_pres_description']}}</td>
+                <td><a href="/view_phar_payment?&id={{i['book_id']}}">Payment</a></td>
+            </tr>
+            {%endfor%}
+        </table>
+        <br><br><br><br><br><br><br><br><br>
+        {%include 'footer.html'%}

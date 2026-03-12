@@ -1,0 +1,44 @@
+{%include 'admin_header.html'%}
+
+  <!-- ======= Hero Section ======= -->
+  <section id="hero" class="d-flex align-items-center">
+    <div class="container">
+      <h1> </h1>
+      <h2> </h2>
+    </div>
+  </section><!-- End Hero -->
+
+    <center>
+      <form action="" style="margin-top: -800px;">
+        <table border="2" class="table table-hover" >
+        <table border="2" class="table">
+            <tr>
+                <th>First name</th>
+                <th>Last name</th>
+                <th>Phone</th>
+                <th>Email</th>
+                <th>House Name</th>
+                <th>Place</th>
+                <th>Gender</th>
+                <th>Blood Group</th>
+                <th>DOB</th>
+                <th>Payment</th>
+            </tr>
+    
+            {%for i in data['view']%}
+            <tr>
+                <td>{{i['first_name']}}</td>
+                <td>{{i['last_name']}}</td>
+                <td>{{i['phone']}}</td>
+                <td>{{i['email']}}</td>
+                <td>{{i['house_name']}}</td>
+                <td>{{i['place']}}</td>
+                <td>{{i['gender']}}</td>
+                <td>{{i['blood_group']}}</td>
+                <td>{{i['dob']}}</td>
+                <td><a href="/view_payment?&id={{i['book_id']}}">Payment</a></td>
+            </tr>
+            {%endfor%}
+        </table>
+        <br><br><br><br><br>
+        {%include 'footer.html'%}

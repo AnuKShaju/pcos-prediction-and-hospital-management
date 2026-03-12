@@ -1,0 +1,27 @@
+{%include 'admin_header.html'%}
+<section id="hero" class="d-flex align-items-center">
+    <div class="container">
+    
+        </div>
+        </section>
+        <form action="" style="margin-top: -800px;">
+        <table border="2" class="table table-hover" >
+        
+            <tr>
+                <th>Patient ID</th>
+                <th>Name</th>
+                <th>Phone</th>
+                <th>Location</th>
+            </tr>
+    
+            {%for i in data['view']%}
+            <tr>
+                <td>{{i['patient_id']}}</td>
+                <td>{{i['first_name']}}</td>
+                <td>{{i['phone']}}</td>
+                <td><a class="btn btn-primary" href="http://www.google.com/maps?q={{i['latitude'] }},{{i['longitude']}}">Location </a></td>
+            </tr>
+            {%endfor%}
+        </table>
+        <br><br><br><br><br><br><br><br><br>
+        {%include 'footer.html'%}

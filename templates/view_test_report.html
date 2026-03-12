@@ -1,0 +1,27 @@
+{%include 'doctor_header.html'%}
+<section id="hero" class="d-flex align-items-center">
+    <div class="container">
+    
+        
+    <center>
+        <form action="" style="margin-top: -200px;" method="post">
+        <table border="5" class="table table-hover" >
+    
+            <tr>
+                <th>lab Prescription description</th>
+                <th>report description</th>
+                <th>date time</th>
+            </tr>
+    
+            {%for i in data['view']%}
+            <tr>
+                <td>{{i['lab_pres_description']}}</td>
+                <td>{{i['report_description']}}</td>
+                <td>{{i['date_time']}}</td>
+            </tr>
+            {%endfor%}
+        </table>
+    </div>
+</section>
+        <br><br><br><br><br><br><br><br><br><br><br><br>
+        {%include 'footer.html'%}

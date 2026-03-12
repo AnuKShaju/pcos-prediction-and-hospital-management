@@ -1,0 +1,32 @@
+{%include 'doctor_header.html'%}
+<section id="hero" class="d-flex align-items-center">
+    <div class="container">
+    
+        </div>
+        </section>
+    <center>
+        <form action="" style="margin-top: -800px;" method="post">
+            <table border="2" class="table table-hover" >
+            <tr>
+                <th>Blood Pressure</th>
+                <th>Sugar</th>
+                <th>Cholesterol</th>
+                <th>Height</th>
+                <th>Weight</th>
+                <th>Date_time</th>
+                
+            </tr>
+    
+            {%for i in data['view']%}
+            <tr>
+                <td>{{i['blood_pressure']}}</td>
+                <td>{{i['sugar']}}</td>
+                <td>{{i['cholesterol']}}</td>
+                <td>{{i['height']}}</td>
+                <td>{{i['weight']}}</td>
+                <td>{{i['date_time']}}</td>
+            </tr>
+            {%endfor%}
+        </table>
+        <br><br><br><br><br><br><br><br><br><br><br><br>
+        {%include 'footer.html'%}

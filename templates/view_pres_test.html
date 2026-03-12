@@ -1,0 +1,29 @@
+{%include 'lab_header.html'%}
+<section id="hero" class="d-flex align-items-center">
+    <div class="container">
+    
+        </div>
+        </section>
+        <form action="" style="margin-top: -800px;" method="post">
+        <table border="2" class="table table-hover" >
+       
+            <tr>
+                <th>lab Prescription description</th>
+                <th>report description</th>
+                <th>date time</th>
+                <th>Report</th>
+                <th>Payment</th>
+            </tr>
+    
+            {%for i in data['view']%}
+            <tr>
+                <td>{{i['lab_pres_description']}}</td>
+                <td>{{i['report_description']}}</td>
+                <td>{{i['date_time']}}</td>
+                <td><a href="/post_report?&id={{i['test_pres_id']}}">Post Lab Report</a></td>
+                <td><a href="/view_lab_payment?&id={{i['book_id']}}">Payment</a></td>
+            </tr>
+            {%endfor%}
+        </table>
+        <br><br><br><br><br>
+        {%include 'footer.html'%}

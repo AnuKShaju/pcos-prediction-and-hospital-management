@@ -1,0 +1,231 @@
+{%include 'admin_header.html'%}
+<section id="hero1" class="d-flex align-items-center">
+    <div class="container">
+        <!-- <h1>Laboratory Registration</h1>
+        <form method="post">
+            <table>
+                <tr>
+                    <th>Laboratory Name</th>
+                    <td><input type="text" name="lbname"></td>
+                </tr>
+                <tr>
+                    <th>Phone</th>
+                    <td><input type="number" name="phone"></td>
+                </tr>
+                <tr>
+                    <th>Email</th>
+                    <td><input type="text" name="email"></td>
+                </tr>
+                <tr>
+                    <th>Username</th>
+                    <td><input type="text" name="uname"></td>
+                </tr>
+                <tr>
+                    <th>Password</th>
+                    <td><input type="password" name="pass"></td>
+                </tr>
+                <tr>
+                    <td colspan="2" align="center"><input type="submit" name="submit" ></td>
+                </tr>
+            </table>
+        </form> -->
+    </div>
+    
+    <link href='https://fonts.googleapis.com/css?family=Ubuntu:500' rel='stylesheet' type='text/css'>
+
+  <div class="login">
+    <div class="login-header">
+      <h1><b>Registration</b></h1>
+    </div>
+    <form action="" method="post" onsubmit="return validateForm()" name="registrationForm" >
+    <div class="login-form">
+        <h6>Laboratory name:</h6>
+        <input type="text" placeholder="firstname" name="fname" pattern="[A-Za-z]+" required/><br>
+      <h6>Phone</h6>
+      <input type="text" placeholder="phone" name="phone" pattern="[0-9]{10}" required/><br>
+      <h6>Email</h6>
+      <input type="email" placeholder="email" name="email" required/><br>
+      <h6>Username:</h6>
+      <input type="text" placeholder="Username" name="uname" pattern="[A-Za-z0-9@]+" required/><br>
+      <h6>Password:</h6>
+      <input type="password" placeholder="Password" name="pass" pattern="[A-Za-z0-9@]+" required/>
+      <br>
+      <input type="submit" name="submit" value="Register" class="login-button"/>
+      <br>
+      
+      <!-- <h6 class="no-access">Can't access your account?</h6> -->
+  </div>
+
+</form>
+</div>
+<div class="error-page">
+  <!-- <div class="try-again">Error: Try again?</div> -->
+</div>
+
+</div>
+<script>
+
+
+
+
+  function validateForm() {
+      var name = document.forms["registrationForm"]["name"].value;
+      var place = document.forms["registrationForm"]["place"].value;
+      var phone = document.forms["registrationForm"]["phone"].value;
+      var email = document.forms["registrationForm"]["email"].value;
+      var uname = document.forms["registrationForm"]["uname"].value;
+      var psw = document.forms["registrationForm"]["psw"].value;
+
+      // Validate Name (Allow only characters)
+      if (!/^[a-zA-Z]+$/.test(name)) {
+          alert("Name should contain only letters.");
+          return false;
+      }
+
+      // Validate Place (Allow only characters)
+      if (!/^[a-zA-Z]+$/.test(place)) {
+          alert("Place should contain only letters.");
+          return false;
+      }
+
+      // Validate Phone (Allow only numbers)
+      if (!/^[0-9]+$/.test(phone)) {
+          alert("Phone should contain only numbers.");
+          return false;
+      }
+
+      // Validate Email format
+      if (!/^\S+@\S+\.\S+$/.test(email)) {
+          alert("Please enter a valid email address.");
+          return false;
+      }
+
+      // Validate UserName (Allow only alphanumeric characters)
+      if (!/^[a-zA-Z0-9]+$/.test(uname)) {
+          alert("UserName should contain only alphanumeric characters.");
+          return false;
+      }
+
+      // You can add more specific validation for the password if needed
+
+      return true; // Form is valid
+  }
+</script>
+
+  
+  <style>body {
+    background:url('http://cdn.wallpapersafari.com/13/6/Mpsg2b.jpg');
+    margin:0px;
+    font-family: 'Ubuntu', sans-serif;
+      background-size: 50% 50%;
+      height: 500px;
+  }
+  
+  #hero1 {
+  width: 100%;
+  height: 1500px;
+  background: url("https://cdn.dribbble.com/users/3422166/screenshots/16496498/pcos_awareness_month.jpg") top center;
+  background-size: cover;
+  margin-bottom: -200px;
+}
+  h1, h2, h3, h4, h5, h6, a {
+    margin:0; padding:0;
+  }
+  .login {
+    margin:0 auto;
+    margin-right: 600px;
+    max-width:500px;
+  }
+  .login-header {
+    color:#ea5555;
+    text-align:center;
+    font-size:300%;
+  }
+  /* .login-header h1 {
+     text-shadow: 0px 5px 15px #000; */
+  }
+  .login-form {
+    border:.5px solid #ed5b5b;
+    background:#4facff;
+    border-radius:10px;
+    box-shadow:0px 0px 10px #cb5e5e;
+  }
+  .login-form h6 {
+    text-align:left;
+    margin-left:40px;
+    color:#1f1b1b;
+  }
+  .login-form {
+    box-sizing:border-box;
+    padding-top:15px;
+      padding-bottom:10%;
+    margin:5% auto;
+    text-align:center;
+  }
+  .login input[type="text"],
+  .login input[type="password"] {
+    max-width:400px;
+      width: 80%;
+    line-height:3em;
+    font-family: 'Ubuntu', sans-serif;
+    margin:1em 2em;
+    border-radius:5px;
+    border:2px solid #f4efef;
+    outline:none;
+    padding-left:10px;
+  }
+  .login-form input[type="submit"] {
+    height:30px;
+    width:100px;
+    background:#fff;
+    border:1px solid #f2f2f2;
+    border-radius:20px;
+    color: rgb(184, 49, 112);
+    text-transform:uppercase;
+    font-family: 'Ubuntu', sans-serif;
+    cursor:pointer;
+  }
+  .sign-up{
+    color:rgb(228, 111, 111);
+    margin-left:-70%;
+    cursor:pointer;
+    text-decoration:underline;
+  }
+  .no-access {
+    color:#E86850;
+    margin:20px 0px 20px -57%;
+    text-decoration:underline;
+    cursor:pointer;
+  }
+  .try-again {
+    color:#f2f2f2;
+    text-decoration:underline;
+    cursor:pointer;
+  }
+  
+  /*Media Querie*/
+  @media only screen and (min-width : 150px) and (max-width : 530px){
+    .login-form h3 {
+      text-align:center;
+      margin:0;
+    }
+    .sign-up, .no-access {
+      margin:10px 0;
+    }
+    .login-button {
+      margin-bottom:10px;
+    }
+  }</style>
+  <script>$('.error-page').hide(0);
+
+    $('.login-button , .no-access').click(function(){
+      $('.login').slideUp(500);
+      $('.error-page').slideDown(1000);
+    });
+    
+    $('.try-again').click(function(){
+      $('.error-page').hide(0);
+      $('.login').slideDown(1000);
+    });</script>
+    </section>
+    {%include 'footer.html'%}

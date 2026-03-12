@@ -1,0 +1,91 @@
+{%include 'lab_header.html'%}
+<section id="hero" class="d-flex align-items-center">
+    <div class="container">
+    
+      
+        <form method="post" action="" style="margin-top:-200px;">
+            <h1>Lab Test Report</h1>
+            <table border="2" class="table table-hover" >
+            <table>
+                <tr>
+                    <th>Report Description</th>
+                    <td><input type="text" name="rdes" class="form-control"></td>
+                </tr>
+                <tr>
+                    <td colspan="2" align="center"><input type="submit" name="submit" value="submit" class="btn btn-success"></td>
+                </tr>
+            </table>
+            <style>
+                body {
+                    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+                    background-image: url('/static/bggng.png');
+                    margin: 0;
+                    padding: 0;
+            
+                    background-repeat: no-repeat;
+                    background-size: cover;
+                    align-items: center;
+                    justify-content: center;
+                    min-height: 100vh;
+                }
+            
+                form {
+                    width: 50%;
+                    overflow-x: auto;
+                }
+            
+                table {
+                    width: 100%;
+                    margin-top: 20px;
+                    border-collapse: collapse;
+                    box-shadow: 0 0 20px rgba(0, 0, 0, 0.1);
+                    background-color: #ffffff;
+                    border-radius: 16px;
+                    overflow: hidden;
+                }
+            
+                th,
+                td {
+                    padding: 15px;
+                    text-align: left;
+                    border-bottom: 1px solid #e0e0e0;
+                }
+            
+                th {
+                    background-color: rgb(53, 145, 148);
+                    color: #ffffff;
+                }
+            
+                tr:hover {
+                    background-color: rgba(34, 31, 70, 0.108);
+                }
+            
+                a {
+                    text-decoration: none;
+                    color: #3498db;
+                    transition: color 0.3s;
+                    font-weight: bold;
+                }
+            
+                a:hover {
+                    color: #2980b9;
+                }
+            
+                /* Responsive styles */
+                @media only screen and (max-width: 600px) {
+                    table {
+                        width: 100%;
+                    }
+            
+                    th,
+                    td {
+                        display: block;
+                        width: 100%;
+                    }
+                }
+            </style>
+        </form>
+    </div>
+</section>
+        <br><br><br><br><br><br><br>
+    {%include 'footer.html'%}
